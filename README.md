@@ -42,6 +42,12 @@ Part 2: Fix invalid orderings
 
 ## Day 6
 
-Part 1:
+Part 1: Find cells visited by path
+- Track seen with \[m\]\[n\]uint4
+- O(mn) 42 ms
 
-Part 2:
+Part 2: Add obstacle to form loop
+- O(mn * mn)
+- Brute force all cells:       65,842 ms
+- Only cells on original path: 16,200 ms
+- Better scope-management:      5,843 ms
